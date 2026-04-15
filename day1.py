@@ -14,4 +14,3 @@ print(6>=6)
 print(4<=6)
 
 
-print("this much for day1")

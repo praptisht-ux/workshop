@@ -10,9 +10,9 @@
 #b = int(a)
 #print("after type casting", type(b))
 
-#a = input("enter the 1st value")
-#b = input("enter the 2st value")
-#print(int(a)+int(b))
+# a = input("enter the 1st value")
+# b = input("enter the 2nd value")
+# print(int(a)+int(b))
 
 #a = "prapti"
 
