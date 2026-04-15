@@ -12,3 +12,6 @@ print(5>3)
 print(2<5)
 print(6>=6)
 print(4<=6)
+
+
+print("this much for day1")
